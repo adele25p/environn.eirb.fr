@@ -6,13 +6,18 @@
 */ -}}
 <section class="pb-20 sm:pb-28">
     <div class="container-site">
-        {{ partial "components/section-header.html" (dict
-            "icon" "leaf"
-            "label" "Le club"
-            "title" "L’écologie"
-            "titleAccent" "sans prise de tête."
-            "description" hugo.Data.club.description
-        ) }}
+        <div class="reveal-up section-header">
+            <span class="badge">
+                {{ partial "ui/icon.html" (dict "name" "leaf" "class" "h-3.5 w-3.5") }}
+                Le club
+            </span>
+            <h2 class="title-section">
+                L’écologie<br><span>sans prise de tête.</span>
+            </h2>
+            <p class="lead">
+                {{ hugo.Data.club.description }}
+            </p>
+        </div>
         <div class="mt-10 grid gap-5 sm:grid-cols-3">
             {{ partial "components/cards/value-card.html" (dict "title" "Notre mission" "description" "Partager des informations accessibles et donner envie d’agir, sans culpabiliser.") }}
             {{ partial "components/cards/value-card.html" (dict "title" "Notre vision" "description" "Faire du campus un lieu où les habitudes durables deviennent simples et collectives.") }}

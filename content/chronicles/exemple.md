@@ -9,5 +9,5 @@ contributors: ["Collaborateur 1", "Collaborateur 2"]
 
 ---
 
-# Exemple de chronique
+## Exemple de chronique
 Ceci est un exemple de chronique écrite en Markdown. Vous pouvez ajouter du texte, des images, des liens et d'autres éléments pour créer un contenu riche et informatif.

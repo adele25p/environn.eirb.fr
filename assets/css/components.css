@@ -4,11 +4,11 @@
 @layer components {
 
   /* --- Text --- */
-  .title-page    { @apply font-heading text-3xl leading-tight font-bold tracking-tight text-ink sm:text-5xl; }
-  .title-section { @apply font-heading text-3xl leading-tight font-bold tracking-tight text-ink sm:text-5xl; }
+  .title-page    { @apply font-heading text-3xl leading-tight font-bold tracking-tight text-ink sm:text-4xl; }
+  .title-section { @apply font-heading text-2xl leading-tight font-bold tracking-tight text-ink sm:text-3xl; }
   .title-section span { @apply text-accent; }
   .title-card    { @apply font-heading text-xl leading-snug font-bold tracking-tight text-ink; }
-  .lead          { @apply max-w-xl text-lg leading-relaxed text-subtle; }
+  .lead          { @apply max-w-xl text-base leading-relaxed text-subtle; }
   .text-body     { @apply text-base leading-relaxed text-subtle; }
   .text-caption  { @apply text-subtle text-sm; }
 
@@ -23,16 +23,16 @@
   /* --- Buttons: <a class="btn btn-primary"> --- */
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-4
-           font-medium no-underline transition-all;
+           text-sm font-medium no-underline transition-all;
   }
   .btn-primary   { @apply bg-accent text-page hover:-translate-y-0.5 hover:brightness-95; }
   .btn-secondary {
     @apply shrink-0 border border-line px-4 py-2 text-sm text-accent
            font-medium transition-colors hover:bg-accent/10;
   }
-  .btn-link     { @apply inline-flex items-center gap-2 font-medium text-accent no-underline transition-all hover:gap-3; }
+  .btn-link     { @apply inline-flex items-center gap-2 text-sm font-medium text-accent no-underline transition-all hover:gap-3; }
   .btn-icon     { @apply inline-flex items-center justify-center rounded-full p-2 text-subtle transition-colors hover:bg-sage; }
-  .btn-inverse  { @apply inline-flex items-center justify-center gap-2 rounded-full bg-page px-6 py-3.5 font-medium whitespace-nowrap text-accent transition-all hover:brightness-95; }
+  .btn-inverse  { @apply inline-flex items-center justify-center gap-2 rounded-full bg-page px-6 py-3.5 text-sm font-medium whitespace-nowrap text-accent transition-all hover:brightness-95; }
 
   /* --- Cards and badges --- */
   .card, .card-link { @apply rounded-3xl border border-line bg-surface; }

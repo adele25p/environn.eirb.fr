@@ -7,15 +7,20 @@
 {{- $club := hugo.Data.club -}}
 <section class="section">
     <div class="container-site">
-        {{ partial "components/section-header.html" (dict
-            "icon" "map-pin"
-            "label" "Le local"
-            "title" "Retrouve-nous"
-            "titleAccent" "sur le campus."
-            "description" "Le local est un espace pour se rencontrer, préparer les actions et échanger autour de l’écologie."
-        ) }}
+        <div class="reveal-up section-header">
+            <span class="badge">
+                {{ partial "ui/icon.html" (dict "name" "map-pin" "class" "h-3.5 w-3.5") }}
+                Le local
+            </span>
+            <h2 class="title-section">
+                Retrouve-nous<br><span>sur le campus.</span>
+            </h2>
+            <p class="lead">
+                Le local est un espace pour se rencontrer, préparer les actions et échanger autour de l’écologie.
+            </p>
+        </div>
         <div class="card mt-10 grid gap-6 p-6 sm:grid-cols-2 sm:p-8">
-            <div class="space-y-4 text-caption">
+            <div class="space-y-4 text-body">
                 <p class="flex gap-3">
                     <span class="text-accent">
                         {{ partial "ui/icon.html" (dict "name" "map-pin") }}
@@ -45,7 +50,7 @@
                     <img src="{{ .RelPermalink }}" alt="Plan d’accès au local de {{ $club.name }}" class="rounded-2xl object-cover">
                 {{ end }}
             {{ else }}
-                <div class="flex min-h-40 items-center justify-center rounded-2xl bg-sage p-6 text-center text-caption">
+                <div class="flex min-h-40 items-center justify-center rounded-2xl bg-sage p-6 text-center text-body">
                     Plan d’accès bientôt disponible.
                 </div>
             {{ end }}

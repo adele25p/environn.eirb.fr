@@ -8,7 +8,18 @@
 <section id="join" class="section section-alt">
   <div class="container-site">
 
-    {{ partial "components/section-header.html" (dict "icon" "send" "label" "Nous rejoindre" "title" "Viens faire vivre l’écologie sur le campus." "description" "Pas de réunions infinies, pas de bureaucratie. Tu viens à ton rythme, tu contribues quand tu veux. L’important, c’est l’envie.") }}
+    <div class="reveal-up section-header">
+      <span class="badge">
+        {{ partial "ui/icon.html" (dict "name" "send" "class" "h-3.5 w-3.5") }}
+        Nous rejoindre
+      </span>
+      <h2 class="title-section">
+        Viens faire vivre l’écologie sur le campus.
+      </h2>
+      <p class="lead">
+        Pas de réunions infinies, pas de bureaucratie. Tu viens à ton rythme, tu contribues quand tu veux. L’important, c’est l’envie.
+      </p>
+    </div>
 
     {{- /* Role cards */}}
     <div class="mt-12 grid min-h-168 gap-5 sm:min-h-56 sm:grid-cols-3 sm:gap-6">
@@ -28,7 +39,7 @@
           </div>
           <div>
             <h3 class="font-heading text-xl font-bold">Rejoins {{ $club.name }} sur Telegram</h3>
-            <p class="mt-1 text-sm opacity-80">
+            <p class="mt-1 text-base leading-relaxed text-page/80">
               C’est là qu’on s’organise et partage les idées.
             </p>
           </div>

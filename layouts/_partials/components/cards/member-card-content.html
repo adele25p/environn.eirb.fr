@@ -11,7 +11,7 @@
       <div class="flex h-full w-full items-center justify-center font-heading text-3xl font-bold text-accent">{{ substr .name 0 1 | upper }}</div>
     {{ end }}
   </div>
-  <h3 class="mt-4 font-heading text-lg leading-tight font-bold">{{ .name }}</h3>
+  <h3 class="title-card mt-4">{{ .name }}</h3>
   {{ with .role }}<span class="mt-1 block text-sm font-medium text-accent">{{ . }}</span>{{ end }}
-  {{ with .description }}<p class="mt-2 text-sm leading-relaxed text-subtle">{{ . }}</p>{{ end }}
+  {{ with .description }}<p class="text-body mt-2">{{ . }}</p>{{ end }}
 </div>

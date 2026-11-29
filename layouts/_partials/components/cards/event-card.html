@@ -1,6 +1,6 @@
 {{- $event := .event -}}
 <article class="reveal-up card card-page p-6"{{ with .delay }} style="transition-delay: {{ . }}ms"{{ end }}>
-  <time class="text-xs uppercase tracking-wider text-accent" datetime="{{ $event.date }}">{{ dateFormat "02/01/2006" $event.date }}</time>
+  <time class="text-caption uppercase tracking-wider text-accent" datetime="{{ $event.date }}">{{ dateFormat "02/01/2006" $event.date }}</time>
   <h2 class="title-card">{{ $event.title }}</h2>
-  <p class="mt-2 text-sm leading-relaxed text-subtle">{{ $event.description }}</p>
+  <p class="text-body mt-2">{{ $event.description }}</p>
 </article>

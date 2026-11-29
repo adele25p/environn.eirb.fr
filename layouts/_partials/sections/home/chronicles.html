@@ -7,7 +7,15 @@
 <section id="chronicles" class="section">
   <div class="container-site">
 
-    {{ partial "components/section-header.html" (dict "icon" "leaf" "label" "Le Fil éco" "title" "1 à 2 infos par semaine," "titleAccent" "rien de plus.") }}
+    <div class="reveal-up section-header">
+      <span class="badge">
+        {{ partial "ui/icon.html" (dict "name" "leaf" "class" "h-3.5 w-3.5") }}
+        Le Fil éco
+      </span>
+      <h2 class="title-section">
+        1 à 2 infos par semaine,<br><span>rien de plus.</span>
+      </h2>
+    </div>
 
     <div class="mt-12 flex min-h-64 items-center">
       {{ $latest := first 3 $chronicles.Pages }}
