@@ -1,0 +1,10 @@
+{{- $href := site.Home.RelPermalink -}}
+{{- $label := "Retour à l’accueil" -}}
+{{- if .IsPage -}}
+  {{- $href = .CurrentSection.RelPermalink -}}
+  {{- $label = .CurrentSection.Title -}}
+{{- end -}}
+<a href="{{ $href }}" class="inline-flex items-center gap-2 text-sm font-medium text-subtle transition-colors hover:text-accent">
+  {{ partial "ui/icon.html" (dict "name" "arrow-left") }}
+  {{ $label }}
+</a>

@@ -1,4 +1,9 @@
 {{ define "main" }}
-{{ partial "sections/actualities/calendar.html" . }}
-{{ partial "sections/actualities/actu.html" . }}
+  {{ partial "pages/list-layout.html" (dict
+    "page" .
+    "sections" (slice
+      "sections/actualities/calendar.html"
+      "sections/actualities/all-actualities.html"
+    )
+  ) }}
 {{ end }}

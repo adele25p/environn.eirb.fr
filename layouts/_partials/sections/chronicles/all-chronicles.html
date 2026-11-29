@@ -1,0 +1,25 @@
+{{- $pages := .Pages -}}
+<section class="{{ if not $pages }}flex flex-1 flex-col{{ else }}pb-12 sm:pb-16{{ end }}">
+  <div class="{{ if not $pages }}flex flex-1 flex-col{{ end }} container-site">
+    <div class="reveal-up">
+      <span class="badge">
+        {{ partial "ui/icon.html" (dict "name" "leaf" "class" "h-3.5 w-3.5") }}
+        Le Fil éco
+      </span>
+      <h1 class="title-page mt-5">{{ .Title }}</h1>
+      <p class="lead mt-4">{{ .Description }}</p>
+    </div>
+
+    {{ if $pages }}
+      <div id="chronicles-grid" class="mt-12 grid-cards">
+        {{ range $i, $page := $pages }}
+          <div class="reveal-up h-full" style="transition-delay: {{ mul (mod $i 3) 90 }}ms">
+            {{ partial "components/cards/chronicle-card.html" $page }}
+          </div>
+        {{ end }}
+      </div>
+    {{ else }}
+      <p class="flex flex-1 items-center justify-center text-center text-body">Aucune chronique pour l’instant. Reviens vite ! 🌱</p>
+    {{ end }}
+  </div>
+</section>

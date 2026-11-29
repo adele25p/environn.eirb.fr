@@ -1,0 +1,10 @@
+{{- $page := .page -}}
+{{- $empty := .empty | default false -}}
+<div class="{{ if $empty }}flex min-h-[calc(100vh-4rem)] flex-col sm:min-h-[calc(100vh-5rem)]{{ end }} pt-32 sm:pt-36">
+  <div class="container-site pb-8">
+    {{ partial "components/buttons/back-link.html" $page }}
+  </div>
+  {{ range .sections }}
+    {{ partial . $page }}
+  {{ end }}
+</div>

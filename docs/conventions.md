@@ -28,6 +28,7 @@ Document de règles de développement : organisation du repo.
 | ❌ | &nbsp;&nbsp;&nbsp;*↳ scripts.html* | Inclusion des scripts JS de toutes les pages. |
 | ❌ | &nbsp;&nbsp;&nbsp;*↳ ui/* | Éléments d'interface structurels et récurrents, constitués du même ensemble de balises HTML obligatoires. Ils ne doivent contenir que très peu, voire pas, de styles. Un élément trop simple, comme un titre seul, n'a pas sa place dans ce dossier. |
 | ❌ | &nbsp;&nbsp;&nbsp;*↳ components/* | Composants réutilisables plus complexes, qui intègrent leur propre style. Chaque variante d'un même élément doit être regroupée dans ce dossier : par exemple, les différents fichiers `*-button.html` pour les boutons. |
+| ❌ | &nbsp;&nbsp;&nbsp;*↳ pages/* | Mise en page commune entre plusieurs pages. Cela permet de réduire la duplication de code, donc de réduire les erreurs et de faciliter la maintenance. |
 | ❌ | &nbsp;&nbsp;&nbsp;*↳ sections/* | Sections autonomes des pages, organisées par page afin d'éviter des fichiers trop longs et de faciliter la maintenance. Elles doivent déléguer autant que possible la création des éléments d'interface aux composants réutilisables. |
 | ❌ | *↳ home.html* | Page d'accueil. |
 | | *↳ chronicles/* | |
