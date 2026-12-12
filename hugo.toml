@@ -14,24 +14,14 @@ title = 'Environn’eirb'
   weight = 10
 
 [[menus.main]]
-  name = 'Actualités'
-  url = '/#actualites'
-  weight = 20
-
-[[menus.main]]
   name = 'Nous rejoindre'
   url = '/#join'
-  weight = 30
-
-[[menus.main]]
-  name = 'À propos'
-  url = '/#about'
-  weight = 40
+  weight = 20
 
 [[menus.main]]
   name = 'Contact'
   url = '/#contact'
-  weight = 50
+  weight = 30
 
 # --- Tailwind CSS v4 integration (see layouts/_partials/head.html) ---
 # Hugo writes hugo_stats.json (the list of HTML classes in use) on every build.

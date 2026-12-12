@@ -2,12 +2,11 @@
   home.html - Home page template.
   Assembles the page sections in order. Each section is a partial in
   layouts/_partials/sections/home/ and carries the id targeted by the header menu
-  (#chronicles, #actualites, #join, #about).
+  (#chronicles, #join, #contact).
 */ -}}
 {{ define "main" }}
   {{ partial "sections/home/hero.html" . }}
   {{ partial "sections/home/chronicles.html" . }}
-  {{ partial "sections/home/actualities.html" . }}
   {{ partial "sections/home/join.html" . }}
   {{ partial "sections/home/contact.html" . }}
 {{ end }}

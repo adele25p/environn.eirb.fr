@@ -27,9 +27,6 @@ The site is 100% static: `public/` is all that needs to be served, no server-sid
 | What | Where |
 |---|---|
 | Chronicles | `content/chronicles/` |
-| Club actualities | `content/actualites/` |
-| Calendar events | `data/events.yaml` |
-| Team members | `data/team.yaml` |
 | Club information (identity, address, contact, links) | `data/club.yaml` |
 | Site navigation and base URL | `hugo.toml` |
 | Styles and fonts | `assets/css/` and `static/fonts/` |
@@ -41,14 +38,6 @@ The site is 100% static: `public/` is all that needs to be served, no server-sid
 2. Fill in the front matter, including the date, title, synthesis, author, and any other relevant information.
 3. Write the content of the chronicle in the body of the file.
 4. If the chronicle is ready for publication, set the `draft` field to `false` in the front matter.
-5. Commit and push the changes to the `main` branch.
-
-### How to add a new actuality
-
-1. Create a new file in `content/actualites/` using the command `hugo new actualites/my-actuality.md`, replacing `my-actuality` with a suitable name for your actuality.
-2. Fill in the front matter, including the title, date, description, and any other relevant information.
-3. Write the content of the actuality in the body of the file.
-4. If the actuality is ready for publication, set the `draft` field to `false` in the front matter.
 5. Commit and push the changes to the `main` branch.
 
 ## Deployment

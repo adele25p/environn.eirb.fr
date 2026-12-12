@@ -1,6 +1,0 @@
-<article class="reveal-up card p-6">
-  <time class="text-caption" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time>
-  <h2 class="title-card">{{ .Title }}</h2>
-  <p class="text-body mt-2">{{ .Params.description }}</p>
-  {{ partial "components/buttons/link-button.html" (dict "class" "mt-5" "href" .RelPermalink "content" (printf `Lire l’actualité %s` (partial "ui/icon.html" (dict "name" "arrow-right")))) }}
-</article>

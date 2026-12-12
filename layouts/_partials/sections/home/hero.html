@@ -29,9 +29,9 @@
 
       <div class="reveal-up" style="transition-delay: 240ms">
         {{ partial "components/buttons/primary-button.html" (dict
-          "href" ((site.GetPage "/about").RelPermalink)
+          "href" "#chronicles"
           "class" "mt-8"
-          "content" (printf `Découvrir le club %s` (partial "ui/icon.html" (dict "name" "arrow-right")))
+          "content" (printf `Découvrir nos chroniques %s` (partial "ui/icon.html" (dict "name" "arrow-right")))
         ) }}
       </div>
     </div>

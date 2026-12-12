@@ -4,7 +4,7 @@
  * ├─ main.css        this file: imports, base styles, animations
  * ├─ theme.css       design tokens (colors, radii, fonts)
  * ├─ components.css  all reusable classes
- * └─ prose.css       Markdown body (chronicles and actualities)
+ * └─ prose.css       Markdown body (chronicles)
  */
 
 @import "tailwindcss";
