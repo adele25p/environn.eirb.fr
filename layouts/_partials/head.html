@@ -12,14 +12,38 @@
 
 <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
 
-{{- /* Self-hosted fonts: Space Grotesk, Inter */ -}}
+{{- /* Self-hosted fonts: Londrina Solid for headings, Inter for body text */ -}}
 <style>
   @font-face {
-    font-family: "Space Grotesk";
+    font-family: "Londrina Solid";
     font-style: normal;
-    font-weight: 400 700;
+    font-weight: 100;
     font-display: swap;
-    src: url("{{ "fonts/space-grotesk-latin.woff2" | relURL }}") format("woff2");
+    src: url("{{ "fonts/londrina-solid-thin.ttf" | relURL }}") format("truetype");
+  }
+
+  @font-face {
+    font-family: "Londrina Solid";
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url("{{ "fonts/londrina-solid-light.ttf" | relURL }}") format("truetype");
+  }
+
+  @font-face {
+    font-family: "Londrina Solid";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("{{ "fonts/londrina-solid-regular.ttf" | relURL }}") format("truetype");
+  }
+
+  @font-face {
+    font-family: "Londrina Solid";
+    font-style: normal;
+    font-weight: 900;
+    font-display: swap;
+    src: url("{{ "fonts/londrina-solid-black.ttf" | relURL }}") format("truetype");
   }
 
   @font-face {

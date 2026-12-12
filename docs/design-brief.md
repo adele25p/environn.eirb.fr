@@ -34,7 +34,7 @@ Document de cadrage produit : présente le contexte du projet, le public cible, 
 **Couleurs** : Différentes teintes de vert (représentant la nature et l'environnement)
 
 **Typographies** :
-  - Titres : Space Grotesk
+  - Titres : Londrina Solid
   - Corps de texte : Inter
 
 **Animations / transitions** : Des animations subtiles pour ajouter de la vie au site, sans le surcharger.
